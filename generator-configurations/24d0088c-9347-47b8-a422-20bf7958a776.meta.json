@@ -1,0 +1,16 @@
+{
+  "iri": "24d0088c-9347-47b8-a422-20bf7958a776",
+  "projectIri": "24d0088c-9347-47b8-a422-20bf7958a776",
+  "types": [
+    "http://dataspecer.com/resources/v1/generator-configuration"
+  ],
+  "userMetadata": {},
+  "metadata": {
+    "creationDate": "2025-10-28T19:56:18.253Z",
+    "modificationDate": "2025-10-28T19:56:43.650Z"
+  },
+  "_version": 1,
+  "_exportVersion": 2,
+  "_exportedAt": "2025-10-28T19:56:47.617Z",
+  "_exportedBy": "http://localhost:3100"
+}
