@@ -1,0 +1,21 @@
+{
+  "iri": "11954909-4b41-4e66-9a08-198b04f69f2e/e690d9e8-bb8e-4d36-8ea7-5c5b6de33e86/ce66fa3b-e0af-4f11-af3d-3b30f4e55fa0",
+  "projectIri": "71aa511b-7cbc-40c6-909c-c82d93638b25",
+  "types": [
+    "https://dataspecer.com/core/model-descriptor/pim-store-wrapper"
+  ],
+  "userMetadata": {
+    "documentBaseUrl": "https://www.w3.org/TR/dx-prof/rdf/prof.ttl",
+    "label": {
+      "en": "prof"
+    }
+  },
+  "metadata": {
+    "creationDate": "2025-10-29T13:58:16.184Z",
+    "modificationDate": "2025-10-29T13:58:17.223Z"
+  },
+  "_version": 1,
+  "_exportVersion": 2,
+  "_exportedAt": "2025-10-29T13:58:27.348Z",
+  "_exportedBy": "http://localhost:3100"
+}

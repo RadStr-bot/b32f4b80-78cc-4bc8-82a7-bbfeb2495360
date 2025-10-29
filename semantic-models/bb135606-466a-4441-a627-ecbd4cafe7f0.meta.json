@@ -1,0 +1,23 @@
+{
+  "iri": "11954909-4b41-4e66-9a08-198b04f69f2e/bb135606-466a-4441-a627-ecbd4cafe7f0",
+  "projectIri": "7d081002-a1e3-42a0-aaf8-712d8d19a677",
+  "types": [
+    "http://dataspecer.com/resources/local/semantic-model"
+  ],
+  "userMetadata": {
+    "label": {
+      "en": "dsv-dap"
+    },
+    "description": {
+      "en": "Semantic model for the profile"
+    }
+  },
+  "metadata": {
+    "creationDate": "2025-10-29T13:58:15.566Z",
+    "modificationDate": "2025-10-29T13:58:16.868Z"
+  },
+  "_version": 1,
+  "_exportVersion": 2,
+  "_exportedAt": "2025-10-29T13:58:27.312Z",
+  "_exportedBy": "http://localhost:3100"
+}

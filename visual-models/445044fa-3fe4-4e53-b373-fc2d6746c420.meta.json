@@ -1,0 +1,16 @@
+{
+  "iri": "11954909-4b41-4e66-9a08-198b04f69f2e/445044fa-3fe4-4e53-b373-fc2d6746c420",
+  "projectIri": "n4roi",
+  "types": [
+    "http://dataspecer.com/resources/local/visual-model"
+  ],
+  "userMetadata": {},
+  "metadata": {
+    "creationDate": "2025-10-29T13:58:15.812Z",
+    "modificationDate": "2025-10-29T13:58:17.090Z"
+  },
+  "_version": 1,
+  "_exportVersion": 2,
+  "_exportedAt": "2025-10-29T13:58:27.325Z",
+  "_exportedBy": "http://localhost:3100"
+}

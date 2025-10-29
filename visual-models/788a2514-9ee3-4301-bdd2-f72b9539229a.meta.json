@@ -1,0 +1,23 @@
+{
+  "iri": "11954909-4b41-4e66-9a08-198b04f69f2e/788a2514-9ee3-4301-bdd2-f72b9539229a",
+  "projectIri": "80bb66a5-4182-4250-90c2-90b7f0b05a7b",
+  "types": [
+    "http://dataspecer.com/resources/local/visual-model"
+  ],
+  "userMetadata": {
+    "label": {
+      "en": "View for Data Specification Vocabulary - Default Application Profile (DSV-DAP)"
+    },
+    "description": {
+      "en": "View model for the profile"
+    }
+  },
+  "metadata": {
+    "creationDate": "2025-10-29T13:58:15.630Z",
+    "modificationDate": "2025-10-29T13:58:16.943Z"
+  },
+  "_version": 1,
+  "_exportVersion": 2,
+  "_exportedAt": "2025-10-29T13:58:27.314Z",
+  "_exportedBy": "http://localhost:3100"
+}

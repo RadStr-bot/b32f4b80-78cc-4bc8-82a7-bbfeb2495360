@@ -1,0 +1,16 @@
+{
+  "iri": "11954909-4b41-4e66-9a08-198b04f69f2e/5c2b8100-6f45-4d30-b7f0-203b54a8c5e3",
+  "projectIri": "8dlkl",
+  "types": [
+    "http://dataspecer.com/resources/local/visual-model"
+  ],
+  "userMetadata": {},
+  "metadata": {
+    "creationDate": "2025-10-29T13:58:15.872Z",
+    "modificationDate": "2025-10-29T13:58:17.154Z"
+  },
+  "_version": 1,
+  "_exportVersion": 2,
+  "_exportedAt": "2025-10-29T13:58:27.327Z",
+  "_exportedBy": "http://localhost:3100"
+}
